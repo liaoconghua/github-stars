@@ -1,10 +1,10 @@
 # GitHub Stars 整理看板
 
-把 `liaoconghua` 的 83 个 GitHub star 逐个归类，并为每个仓库写了一句中文的「这玩意儿是干啥的」。
+把 `liaoconghua` 的 104 个 GitHub star 逐个归类，并为每个仓库写了一句中文的「这玩意儿是干啥的」。
 
-**在线看板**：`https://liaoconghua.github.io/github-stars/`（Pages 开启后生效）
+**在线看板**：https://liaoconghua.github.io/github-stars/
 
-> 说明：GitHub 的星标本身**不支持文件夹和自定义标签**，只能按仓库归类。这个仓库是星标的一份镜像索引 —— 用文件夹分组、用标签检索，想改星标仍然要回 [github.com/stars](https://github.com/stars/liaoconghua)。
+> 说明：GitHub 的星标本身**不支持文件夹和自定义标签**，只能按仓库归类。这个仓库是星标的一份镜像索引 —— 用文件夹分组、用标签检索，想改星标仍要回 [github.com/stars](https://github.com/stars/liaoconghua)。
 
 ---
 
@@ -12,11 +12,11 @@
 
 | 文件夹 | 数量 | 内容 |
 |---|---:|---|
-| [01-Agent技能](./01-Agent技能/) | 19 | 把「怎么干活」固化成的可复用技能包，以及把某人的思维方式蒸馏成 skill |
-| [02-开发工具](./02-开发工具/) | 25 | 让 agent 跑起来的骨架、模型网关、浏览器自动化、代码理解与记忆 |
-| [03-内容生产](./03-内容生产/) | 14 | 改文风、做设计、处理影音与文档 |
-| [04-业务系统](./04-业务系统/) | 12 | 可直接部署的业务系统，以及影视/自媒体运营工具 |
-| [05-学习生活](./05-学习生活/) | 13 | 教材课程、孩子学习工具，以及游戏地图这类非工程向收藏 |
+| [01-Agent技能](./01-Agent技能/) | 20 | 把「怎么干活」固化成的可复用技能包，以及把某人的思维方式蒸馏成 skill |
+| [02-开发工具](./02-开发工具/) | 32 | 让 agent 跑起来的骨架、模型网关、浏览器自动化、代码理解与记忆 |
+| [03-内容生产](./03-内容生产/) | 18 | 改文风、做设计、处理影音与文档 |
+| [04-业务系统](./04-业务系统/) | 16 | 可直接部署的业务系统，以及影视/自媒体运营工具 |
+| [05-学习生活](./05-学习生活/) | 18 | 教材课程、孩子学习工具，以及游戏地图这类非工程向收藏 |
 
 其他文件：
 
@@ -28,27 +28,17 @@
 
 ---
 
-## 核心结论
+## 当前判读
 
-### 收藏高度集中在最近半年
+- **保留 22** 个：值得长期留着
+- **待定 66** 个：需要实际用一次再决定
+- **可取消 16** 个：重复或信息不足
 
-83 个收藏里 **80 个是 2026 年 5 月之后收的**，几乎没有沉淀期。「记不住是干啥的」是囤积的必然结果。
+标注为「重复」的仓库：`Graphify-Labs/graphify`、`VoltAgent/awesome-claude-code-subagents`、`abhigyanpatwari/GitNexus`、`colbymchenry/codegraph`、`jnMetaCode/agency-agents-zh`、`op7418/Humanizer-zh`、`tirth8205/code-review-graph`
 
-### 真正的问题是同质内容重复囤
+无仓库描述的：`ProfSynapse/Professor-Synapse`、`rtjowo/Openclaw-With-Apple`、`TradingAi666/tzfilm-Group-Digest`、`timepatience/-Football-Match-Deep-Analysis-Skill-v4-Group-to-Knockout-Edition`
 
-| 重复簇 | 收了几份 | 实际关系 |
-|---|---|---|
-| Agent Skills 合集 | 5+ | `agency-agents` 与 `agency-agents-zh` 是同一项目的中英文版；`awesome-claude-code` 与 `awesome-claude-code-subagents` 是索引与其子集 |
-| 代码知识图谱 | 4+1 | `graphify`／`codegraph`／`GitNexus`／`code-review-graph` 是同赛道四个竞品，另加轻量版 `repomix` |
-| Agent 运行时 | 6 | 其中 3 个星数不足 1000，属早期个人项目 |
-
-### 判读结果
-
-- **保留 22**：值得长期留着，其中 4 个本机已装
-- **待定 45**：需要实际用一次再决定
-- **可取消 16**：重复或信息不足
-
-判读依据是重复度、成熟度（星数、描述完整度）与本地已装组件，不是对项目本身的客观评价。取消 star 不影响项目本身。
+判读依据是重复度、成熟度（星数、描述完整度）与已安装组件，不是对项目本身的客观评价。取消 star 不影响项目本身。
 
 ---
 
@@ -58,34 +48,32 @@
 
 | 标签 | 含义 | 数量 |
 |---|---|---:|
-| `CLI` | 命令行工具 | 10 |
-| `桌面端` | 桌面应用 | 7 |
-| `Web` | 网页应用或站点 | 11 |
+| `CLI` | 命令行工具 | 14 |
+| `桌面端` | 桌面应用 | 10 |
+| `Web` | 网页应用或站点 | 16 |
 | `MCP` | Model Context Protocol 服务 | 2 |
-| `库` | 给开发者调用的库/框架 | 13 |
-| `插件` | 插件或 agent skill | 18 |
-| `合集` | 清单/awesome 类合集 | 16 |
+| `库` | 给开发者调用的库/框架 | 18 |
+| `插件` | 插件或 agent skill | 20 |
+| `合集` | 清单/awesome 类合集 | 18 |
 | `模板` | 项目模板 | 1 |
 | `教程` | 教程、课程或源码剖析 | 6 |
-| `中文` | 中文项目或中文文档 | 28 |
+| `中文` | 中文项目或中文文档 | 39 |
 | `已装` | 本机已安装 | 4 |
-| `重复` | 与他人重复，建议二选一 | 7 |
-| `低星` | star 低于 1000 | 17 |
+| `重复` | 与其他收藏功能重叠，建议二选一 | 7 |
+| `低星` | star 低于 1000 | 24 |
 | `无描述` | 仓库无描述，用途需自行确认 | 4 |
 
 ---
 
 ## 如何更新
 
-数据来自 GitHub 公开 REST API：
+本仓库内容由 `github-stars-organizer` 技能生成，判读基线为 `assets/judgments.json`。
 
-```bash
-curl -H "Accept: application/vnd.github.star+json" \
-  "https://api.github.com/users/liaoconghua/starred?per_page=100&page=1" \
-  -o stars_raw.json
-```
+典型流程：
 
-修改生成脚本里的用途说明字典与标签标注后重跑，覆盖本仓库内容即可。
+1. 拉取最新 star 并与基线比对，列出新增待判读项
+2. 在基线中为新增项补充 `cat` / `what` / `verdict` / `form`
+3. 重建全部产物并推送
 
 判定标准：新收的仓库如果不能一句话说清它解决什么具体问题，就不要收。
 
@@ -93,6 +81,6 @@ curl -H "Accept: application/vnd.github.star+json" \
 
 ## 数据快照
 
-- 抓取时间：2026-10-20
-- 来源：`GET /users/liaoconghua/starred`（公开数据，无需鉴权）
+- 抓取时间：2026-11-10
+- 来源：`GET /users/liaoconghua/starred`
 - ★ 数为抓取时的快照值
